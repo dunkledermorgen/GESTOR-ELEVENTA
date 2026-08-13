@@ -1,0 +1,41 @@
+{
+  "appId": "com.eleventa.gestorpedidos",
+  "productName": "GESTOR PEDIDOS ELEVENTA",
+  "copyright": "Copyright © 2026 BambuCode / Farmacia Omega",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "assets/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.ico",
+    "publisherName": "BambuCode SA de CV",
+    "signingHashAlgorithms": ["sha256"],
+    "certificateFile": "${env.CSC_LINK}",
+    "certificatePassword": "${env.CSC_KEY_PASSWORD}",
+    "verifyUpdateCodeSignature": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Gestor Pedidos Eleventa",
+    "uninstallDisplayName": "Desinstalar Gestor Pedidos Eleventa",
+    "runAfterFinish": true
+  }
+}

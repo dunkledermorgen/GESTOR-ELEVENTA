@@ -1,0 +1,8 @@
+{
+  "name": "GESTOR PEDIDOS ELEVENTA",
+  "description": "Módulo Extensión Oficial de Gestor de Pedidos para Eleventa Punto de Venta (BambuCode) - Farmacia Omega",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
